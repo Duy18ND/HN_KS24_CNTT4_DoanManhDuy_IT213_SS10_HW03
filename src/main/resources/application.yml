@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: rikkeipay-prompt-registry
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o
+
+langfuse:
+  public-key: ${LANGFUSE_PUBLIC_KEY}
+  secret-key: ${LANGFUSE_SECRET_KEY}
+  base-url: "https://cloud.langfuse.com"
